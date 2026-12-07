@@ -94,6 +94,7 @@ async function addSleepRecord(formData: FormData): Promise<RecordResult> {
     }
 
     revalidatePath('/');
+    revalidatePath('/home');
 
     return { data: recordData };
   } catch (error) {
